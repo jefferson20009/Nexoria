@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const f=document.getElementById('authForm');if(f)f.onsubmit=e=>{e.preventDefault();document.getElementById('authMessage').textContent='Modo de prueba: no se creó una cuenta ni se enviaron tus datos.'}});

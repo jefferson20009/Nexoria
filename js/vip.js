@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('redeem');if(b)b.onclick=()=>{const v=document.getElementById('key').value.trim();document.getElementById('keyMessage').textContent=v?'El canje seguro aún no está conectado. No se activó ninguna membresía.':'Escribe una llave para continuar.'}});
